@@ -2,4 +2,4 @@
 *.pdf binary
 *.mp4 binary
 *.zip binary
-*.eml -text
+*.eml binary

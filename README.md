@@ -2,6 +2,8 @@
 
 ## Interactive web demo
 
+Open the [live workspace](https://c2c-outreach-assessment.vercel.app) or browse the [GitHub repository](https://github.com/officialankit18/c2c-outreach-assessment).
+
 Run `python webserver.py` and open `http://127.0.0.1:8766`. The web workspace uses the same Python review rules as the CLI. You can filter and search results, import posts as JSON, export a CSV and download an email draft with the sample PDF attached. The walkthrough and source download are available on the page.
 
 Vercel serves `public` and the stateless Python function in `api/index.py`. The web endpoint reviews posts and prepares sample drafts. Live LinkedIn browser sessions, Word conversion, the persistent outreach ledger and Gmail operations run through the local Python commands below. Git pushes can trigger Vercel deployments once the repository is connected.
