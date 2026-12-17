@@ -1,0 +1,5 @@
+{
+  "subject": "Java contract opportunity in {location} | {candidate}",
+  "body": "Hi {first_name},\n\nI saw your post about the {title} opening in {location}. {hook}\n\nI’ve attached {candidate}’s résumé. Is the team still accepting C2C submissions for this role?\n\nThank you,\n{sender_name}",
+  "followup": "Hi {first_name},\n\nIs the {title} contract in {location} still open? I’m following up on {candidate}’s profile and have attached the résumé again for reference.\n\nThank you,\n{sender_name}"
+}

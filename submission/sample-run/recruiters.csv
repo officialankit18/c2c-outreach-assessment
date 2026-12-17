@@ -1,0 +1,11 @@
+﻿recruiter_name,recruiter_email,role,post_url,job_description,published_at,decision
+Morgan Lee,morgan@example.com,Senior Java Developer,,"Hiring a Senior Java Developer on C2C in Austin, TX. The payments team needs Spring Boot and PostgreSQL. Please send a profile to morgan@example.com.",2026-12-17T06:27:17.009979+00:00,Eligible
+Alex Chen,alex@example.net,Java Developer,,Java Developer C2C with a US client. Role is onsite in Toronto. alex@example.net,2026-12-17T05:27:17.009979+00:00,US job location unconfirmed
+Robin Shaw,robin@example.org,Java Backend Engineer,,"Java Backend Engineer opening. US remote, W2 or C2C accepted. We use Kafka and Java for event processing. Apply to robin@example.org.",2026-12-17T03:27:17.009979+00:00,Eligible
+Riley Ford,riley@example.net,Java Developer,,"Bench Sales Hotlist. Java Developer on our bench, available for C2C. riley@example.net",2026-12-17T02:27:17.009979+00:00,Consultant marketing
+Morgan Lee,morgan@example.com,Java Developer,,Java Developer C2C contract in Austin. Updated team brief available. Contact MORGAN@example.com.,2026-12-17T00:27:17.009979+00:00,Duplicate contact
+Casey Hall,casey@example.org,Java Developer,,Hiring a Java Developer. Full-Time W2 only. No C2C. casey@example.org,2026-12-16T22:27:17.009979+00:00,C2C unavailable
+Taylor Lane,taylor@example.com,QA Automation Engineer,,"QA Automation Engineer, C2C. Work alongside our Java Developer. taylor@example.com",2026-12-16T20:27:17.009979+00:00,Role mismatch
+Jamie Reed,,Java Developer,,Hiring a Java Developer for a C2C contract. Apply via our careers page.,2026-12-16T18:27:17.009979+00:00,No published email
+Avery Hill,avery@example.org,Java Developer,,Remote Java Developer on C2C. avery@example.org,2026-12-16T16:27:17.009979+00:00,US job location unconfirmed
+Sam Ellis,sam@example.net,Java Developer,,Hiring a Java Developer on C2C. sam@example.net,2026-12-16T06:27:17.009979+00:00,Outside 24-hour window

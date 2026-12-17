@@ -1,0 +1,185 @@
+[
+  {
+    "id": "A01",
+    "author": "Morgan Lee",
+    "title": "Senior Java Developer",
+    "location": "Austin, TX",
+    "text": "Hiring a Senior Java Developer on C2C in Austin, TX. The payments team needs Spring Boot and PostgreSQL. Please send a profile to morgan@example.com.",
+    "published_at": "2026-12-17T06:27:17.009979+00:00",
+    "eligible": true,
+    "reason": "Eligible",
+    "keywords": [
+      "Java Developer",
+      "C2C"
+    ],
+    "emails": [
+      "morgan@example.com"
+    ],
+    "email": "morgan@example.com"
+  },
+  {
+    "id": "A05",
+    "author": "Alex Chen",
+    "title": "Java Developer",
+    "location": "Toronto, Canada",
+    "text": "Java Developer C2C with a US client. Role is onsite in Toronto. alex@example.net",
+    "published_at": "2026-12-17T05:27:17.009979+00:00",
+    "eligible": false,
+    "reason": "US job location unconfirmed",
+    "keywords": [
+      "Java Developer",
+      "C2C"
+    ],
+    "emails": [
+      "alex@example.net"
+    ],
+    "email": ""
+  },
+  {
+    "id": "A02",
+    "author": "Robin Shaw",
+    "title": "Java Backend Engineer",
+    "location": "Remote, United States",
+    "text": "Java Backend Engineer opening. US remote, W2 or C2C accepted. We use Kafka and Java for event processing. Apply to robin@example.org.",
+    "published_at": "2026-12-17T03:27:17.009979+00:00",
+    "eligible": true,
+    "reason": "Eligible",
+    "keywords": [
+      "C2C",
+      "W2"
+    ],
+    "emails": [
+      "robin@example.org"
+    ],
+    "email": "robin@example.org"
+  },
+  {
+    "id": "A06",
+    "author": "Riley Ford",
+    "title": "Java Developer",
+    "location": "Dallas, TX",
+    "text": "Bench Sales Hotlist. Java Developer on our bench, available for C2C. riley@example.net",
+    "published_at": "2026-12-17T02:27:17.009979+00:00",
+    "eligible": false,
+    "reason": "Consultant marketing",
+    "keywords": [
+      "Java Developer",
+      "C2C",
+      "Bench",
+      "Sales",
+      "Hotlist"
+    ],
+    "emails": [
+      "riley@example.net"
+    ],
+    "email": ""
+  },
+  {
+    "id": "A03",
+    "author": "Morgan Lee",
+    "title": "Java Developer",
+    "location": "Austin, TX",
+    "text": "Java Developer C2C contract in Austin. Updated team brief available. Contact MORGAN@example.com.",
+    "published_at": "2026-12-17T00:27:17.009979+00:00",
+    "eligible": false,
+    "reason": "Duplicate contact",
+    "keywords": [
+      "Java Developer",
+      "C2C"
+    ],
+    "emails": [
+      "morgan@example.com"
+    ],
+    "email": "morgan@example.com"
+  },
+  {
+    "id": "A07",
+    "author": "Casey Hall",
+    "title": "Java Developer",
+    "location": "New York, NY",
+    "text": "Hiring a Java Developer. Full-Time W2 only. No C2C. casey@example.org",
+    "published_at": "2026-12-16T22:27:17.009979+00:00",
+    "eligible": false,
+    "reason": "C2C unavailable",
+    "keywords": [
+      "Java Developer",
+      "C2C",
+      "W2",
+      "Full-Time"
+    ],
+    "emails": [
+      "casey@example.org"
+    ],
+    "email": ""
+  },
+  {
+    "id": "A08",
+    "author": "Taylor Lane",
+    "title": "QA Automation Engineer",
+    "location": "Boston, MA",
+    "text": "QA Automation Engineer, C2C. Work alongside our Java Developer. taylor@example.com",
+    "published_at": "2026-12-16T20:27:17.009979+00:00",
+    "eligible": false,
+    "reason": "Role mismatch",
+    "keywords": [
+      "Java Developer",
+      "C2C"
+    ],
+    "emails": [
+      "taylor@example.com"
+    ],
+    "email": ""
+  },
+  {
+    "id": "A09",
+    "author": "Jamie Reed",
+    "title": "Java Developer",
+    "location": "Denver, CO",
+    "text": "Hiring a Java Developer for a C2C contract. Apply via our careers page.",
+    "published_at": "2026-12-16T18:27:17.009979+00:00",
+    "eligible": false,
+    "reason": "No published email",
+    "keywords": [
+      "Java Developer",
+      "C2C"
+    ],
+    "emails": [],
+    "email": ""
+  },
+  {
+    "id": "A10",
+    "author": "Avery Hill",
+    "title": "Java Developer",
+    "location": "Remote",
+    "text": "Remote Java Developer on C2C. avery@example.org",
+    "published_at": "2026-12-16T16:27:17.009979+00:00",
+    "eligible": false,
+    "reason": "US job location unconfirmed",
+    "keywords": [
+      "Java Developer",
+      "C2C"
+    ],
+    "emails": [
+      "avery@example.org"
+    ],
+    "email": ""
+  },
+  {
+    "id": "A04",
+    "author": "Sam Ellis",
+    "title": "Java Developer",
+    "location": "Dallas, TX",
+    "text": "Hiring a Java Developer on C2C. sam@example.net",
+    "published_at": "2026-12-16T06:27:17.009979+00:00",
+    "eligible": false,
+    "reason": "Outside 24-hour window",
+    "keywords": [
+      "Java Developer",
+      "C2C"
+    ],
+    "emails": [
+      "sam@example.net"
+    ],
+    "email": ""
+  }
+]

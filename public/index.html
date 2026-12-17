@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="An interactive C2C recruiter outreach assessment. Review recent US Java contracts, inspect filtering decisions, and preview personalized outreach."
+    />
+    <title>C2C Desk · Recruiter review</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="C2C Desk home"
+        ><span class="mark">C</span>C2C<span class="brand-light">Desk</span></a
+      >
+      <nav aria-label="Main navigation">
+        <a href="#workspace" class="active">Workspace</a
+        ><a href="#walkthrough">Walkthrough</a
+        ><a href="/project.zip" download>Source code ↗</a>
+      </nav>
+      <span class="demo"><i></i> Sample workspace</span>
+    </header>
+    <main>
+      <section class="intro">
+        <div>
+          <p class="eyebrow">RECRUITER OUTREACH</p>
+          <h1>Find the right conversation.</h1>
+          <p class="subtitle">
+            Review recent US Java contracts and prepare a relevant introduction.
+          </p>
+        </div>
+        <div class="actions">
+          <label class="button secondary" for="upload"
+            >Import posts <span>↑</span></label
+          ><input
+            id="upload"
+            type="file"
+            accept=".json,application/json"
+            hidden
+          /><button id="refresh">Run sample review <span>↗</span></button>
+        </div>
+      </section>
+      <div class="scope">
+        <span>Java Developer</span><span>C2C contracts</span
+        ><span>United States</span><span>Past 24 hours</span>
+        <p id="timestamp">Connecting to review API…</p>
+      </div>
+      <p id="status" class="status" role="status" aria-live="polite">
+        Loading the sample posts…
+      </p>
+      <section class="metrics" aria-label="Review summary">
+        <article>
+          <p>Posts reviewed</p>
+          <strong id="total">—</strong><span>Every post gets a decision</span>
+        </article>
+        <article class="highlight">
+          <p>Eligible contacts</p>
+          <strong id="eligible">—</strong
+          ><span>Recent, relevant, contactable</span>
+        </article>
+        <article>
+          <p>Set aside</p>
+          <strong id="excluded">—</strong
+          ><span>See the reason for each post</span>
+        </article>
+        <article>
+          <p>Email drafts</p>
+          <strong id="drafts">—</strong><span>Ready for your review</span>
+        </article>
+      </section>
+      <section class="workspace" id="workspace">
+        <div class="list-panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Recruiter review</h2>
+              <p>Select a post to inspect the evidence.</p>
+            </div>
+            <button class="text-button" id="export" disabled>
+              Export CSV ↓
+            </button>
+          </div>
+          <div class="controls">
+            <div class="tabs" aria-label="Filter posts">
+              <button class="selected" data-filter="all" aria-pressed="true">
+                All posts</button
+              ><button data-filter="eligible" aria-pressed="false">
+                Eligible</button
+              ><button data-filter="excluded" aria-pressed="false">
+                Set aside
+              </button>
+            </div>
+            <label class="search-label"
+              ><span class="sr-only">Search posts</span
+              ><input
+                type="search"
+                id="search"
+                placeholder="Search name, role or location"
+            /></label>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Recruiter / opening</th>
+                  <th>Location</th>
+                  <th>Decision</th>
+                  <th><span class="sr-only">Inspect</span></th>
+                </tr>
+              </thead>
+              <tbody id="rows"></tbody>
+            </table>
+          </div>
+          <p id="empty" class="empty" hidden>No posts match this view.</p>
+          <div class="list-footer">
+            <span id="count">Waiting for results</span
+            ><span>Publication time checked in UTC</span>
+          </div>
+        </div>
+        <aside class="detail-panel" aria-label="Selected post" id="detail">
+          <p class="empty">Select a post to review its details.</p>
+        </aside>
+      </section>
+      <section class="lower">
+        <article class="guide">
+          <p class="eyebrow">HOW THE REVIEW WORKS</p>
+          <h2>A reason behind every decision.</h2>
+          <div class="rule">
+            <b>Recency & location</b>
+            <p>Checks the publication timestamp and US job location.</p>
+          </div>
+          <div class="rule">
+            <b>Contract & role</b>
+            <p>
+              Accepts C2C Java openings. Flags W2-only roles, hotlists and
+              unrelated jobs.
+            </p>
+          </div>
+          <div class="rule">
+            <b>Contact & duplicates</b>
+            <p>
+              Extracts published email addresses and keeps the newest eligible
+              post per contact.
+            </p>
+          </div>
+          <p class="note">
+            Import a JSON array of up to 200 posts with unique id, text and
+            published_at. Add title, author, location and country for precise
+            review. Maximum file size is 2 MB.
+          </p>
+        </article>
+        <article class="video-panel" id="walkthrough">
+          <div>
+            <p class="eyebrow">PROJECT WALKTHROUGH</p>
+            <h2>See the pipeline in action.</h2>
+          </div>
+          <video
+            controls
+            preload="metadata"
+            aria-label="Narrated project walkthrough"
+          >
+            <source src="/walkthrough.mp4" type="video/mp4" />
+          </video>
+          <p>
+            The 94-second walkthrough demonstrates API review, PDF attachments
+            and duplicate suppression with local SMTP capture.
+          </p>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <a class="brand" href="/">C2C<span class="brand-light">Desk</span></a>
+      <p>
+        Fictional sample contacts, candidate and email template. Draft previews
+        use an example résumé. Live LinkedIn and Gmail connectors are included
+        in the Python source.
+      </p>
+    </footer>
+  </body>
+</html>

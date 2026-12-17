@@ -1,0 +1,8 @@
+.git
+.venv
+runs
+clients
+.env*
+__pycache__
+submission
+test_assessment.py

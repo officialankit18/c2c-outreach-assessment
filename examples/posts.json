@@ -1,0 +1,12 @@
+[
+  {"id":"A01","hours_ago":2,"author":"Morgan Lee","title":"Senior Java Developer","location":"Austin, TX","text":"Hiring a Senior Java Developer on C2C in Austin, TX. The payments team needs Spring Boot and PostgreSQL. Please send a profile to morgan@example.com."},
+  {"id":"A02","hours_ago":5,"author":"Robin Shaw","title":"Java Backend Engineer","location":"Remote, United States","text":"Java Backend Engineer opening. US remote, W2 or C2C accepted. We use Kafka and Java for event processing. Apply to robin@example.org."},
+  {"id":"A03","hours_ago":8,"author":"Morgan Lee","title":"Java Developer","location":"Austin, TX","text":"Java Developer C2C contract in Austin. Updated team brief available. Contact MORGAN@example.com."},
+  {"id":"A04","hours_ago":26,"author":"Sam Ellis","title":"Java Developer","location":"Dallas, TX","text":"Hiring a Java Developer on C2C. sam@example.net"},
+  {"id":"A05","hours_ago":3,"author":"Alex Chen","title":"Java Developer","location":"Toronto, Canada","text":"Java Developer C2C with a US client. Role is onsite in Toronto. alex@example.net"},
+  {"id":"A06","hours_ago":6,"author":"Riley Ford","title":"Java Developer","location":"Dallas, TX","text":"Bench Sales Hotlist. Java Developer on our bench, available for C2C. riley@example.net"},
+  {"id":"A07","hours_ago":10,"author":"Casey Hall","title":"Java Developer","location":"New York, NY","text":"Hiring a Java Developer. Full-Time W2 only. No C2C. casey@example.org"},
+  {"id":"A08","hours_ago":12,"author":"Taylor Lane","title":"QA Automation Engineer","location":"Boston, MA","text":"QA Automation Engineer, C2C. Work alongside our Java Developer. taylor@example.com"},
+  {"id":"A09","hours_ago":14,"author":"Jamie Reed","title":"Java Developer","location":"Denver, CO","text":"Hiring a Java Developer for a C2C contract. Apply via our careers page."},
+  {"id":"A10","hours_ago":16,"author":"Avery Hill","title":"Java Developer","location":"Remote","text":"Remote Java Developer on C2C. avery@example.org"}
+]

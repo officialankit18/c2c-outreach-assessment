@@ -1,0 +1,6 @@
+aiosmtpd>=1.4.6,<2
+requests>=2.32,<3
+playwright>=1.48,<2
+keyring>=25,<26
+python-docx>=1.1,<2
+pywin32>=306; platform_system == "Windows"

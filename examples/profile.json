@@ -1,0 +1,8 @@
+{
+  "candidate": "Jordan Reed",
+  "sender_name": "Alex at the demo desk",
+  "skills": ["Java", "Spring Boot", "PostgreSQL", "Kafka"],
+  "resume": "jordan-demo.pdf",
+  "cc": [],
+  "bcc": []
+}
